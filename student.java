@@ -1,4 +1,4 @@
-public class student {
+public class Student {
     private String name;
     private int bagSize;
     public Student(String name, int bagSize) {
